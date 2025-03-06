@@ -1,5 +1,3 @@
-# Profile
-
 ProfileとはPowerShellスクリプト群と設定をまとめたフォルダです  
 Profileを切り替えることでHeadquartersを特定用途向けの状態にすることができます
 
