@@ -15,3 +15,8 @@ Profileをチュートリアルスクリプトにすることで学習用のス�
 
 リポジトリ上の場所  
 https://github.com/fuqunaga/Headquarters/tree/main/Headquarters/Resources/TutorialScripts
+
+
+# FAQ
+### 日本語が文字化けする
+スクリプトファイルのエンコードが**BOM付きUTF-8**になっていないかもしれません
