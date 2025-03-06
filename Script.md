@@ -20,3 +20,9 @@ https://github.com/fuqunaga/Headquarters/tree/main/Headquarters/Resources/Tutori
 # FAQ
 ### 日本語が文字化けする
 スクリプトファイルのエンコードが**BOM付きUTF-8**になっていないかもしれません
+
+### ヘルプが反映されない
+ヘルプと関数宣言の間が２行以上空いてないかもしれません
+
+> [スクリプト本体の最初の項目 (ヘルプの後) が関数宣言である場合は、スクリプト ヘルプの末尾と関数宣言の間に少なくとも 2 つの空白行が必要です。 それ以外の場合、ヘルプは、スクリプトのヘルプではなく、関数のヘルプとして解釈されます。](https://learn.microsoft.com/ja-jp/powershell/module/microsoft.powershell.core/about/about_comment_based_help?view=powershell-7.5#syntax-for-comment-based-help-in-scripts)
+
