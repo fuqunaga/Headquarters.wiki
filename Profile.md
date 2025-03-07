@@ -29,15 +29,15 @@ https://github.example.com/myuser/myrepository.git[?path=/path/to/subfolder][#re
 ```
 Unity Package Managerの[特定のリビジョンをターゲットにする](https://docs.unity3d.com/ja/2023.2/Manual/upm-git.html#revision)、[リポジトリのサブフォルダーにあるパッケージの指定](https://docs.unity3d.com/ja/2023.2/Manual/upm-git.html#subfolder)の書式を踏襲しています
 
-## バックアップ
-Profileを切り替えると、それまでのProfileは`.\HeadquartersData\ProfileBackup\Profile_[yyyyMMdd_HHmmss]`フォルダにバックアップとして残ります  
-バックアップから復旧することも可能です
 
 
 ## ローカルフォルダ
 ローカルPC上の任意のフォルダをProfileとして参照できます  
 シンボリックリンクとして参照するためアプリケーションをzipなどで固めて配布できない点にご注意ください
 新しいProfileの開発用途を想定しています
+## バックアップ
+Profileを切り替えると、それまでのProfileは`.\HeadquartersData\ProfileBackup\Profile_[yyyyMMdd_HHmmss]`フォルダにバックアップとして残ります  
+バックアップから復旧することも可能です
 
 
 # Profileのフォルダ構成
