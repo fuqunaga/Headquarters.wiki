@@ -4,7 +4,7 @@ Profileを切り替えることでHeadquartersを特定用途向けの状態に�
 Headquartersは次のフォルダ構成を想定しています
 
 ```
-HeadquartersData/
+.\HeadquartersData/
 └── Profile/
     ├── setting.json
     └── Scripts/
@@ -33,7 +33,7 @@ Unity Package Managerの[特定のリビジョンをターゲットにする](ht
 
 ## ローカルフォルダ
 ローカルPC上の任意のフォルダをProfileとして参照できます  
-シンボリックリンクとして参照するためアプリケーションをzipなどで固めて配布できない点にご注意ください
+シンボリックリンクとして参照するためアプリケーションをzipなどで固めて配布できない点にご注意ください  
 新しいProfileの開発用途を想定しています
 ## バックアップ
 Profileを切り替えると、それまでのProfileは`.\HeadquartersData\ProfileBackup\Profile_[yyyyMMdd_HHmmss]`フォルダにバックアップとして残ります  
