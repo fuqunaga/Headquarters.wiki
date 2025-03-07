@@ -4,7 +4,7 @@ Profileを切り替えることでHeadquartersを特定用途向けの状態に�
 Headquartersは次のフォルダ構成を想定しています
 
 ```
-.\HeadquartersData/
+./HeadquartersData/
 └── Profile/
     ├── setting.json
     └── Scripts/
