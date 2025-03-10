@@ -3,7 +3,7 @@
 1. 開発中のスクリプトがリアルタイムでHQに反映されるので動作を確認します
 1. GitリポジトリにPushします
 1. ProfileウィンドウからGit URLで指定して自身のProfileに切り替わり正しく動作することを確認します
-1. `.\Headquarters\profiles.json`を編集して自身のProfileを追加するとProfileウィンドウのリストに表示されるようにります
+1. `.\HeadquartersData\profiles.json`を編集して自身のProfileを追加するとProfileウィンドウのリストに表示されるようにります
 
 
 # Profileのフォルダ構成
