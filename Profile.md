@@ -30,14 +30,25 @@ https://github.example.com/myuser/myrepository.git[?path=/path/to/subfolder][#re
 Unity Package Managerの[特定のリビジョンをターゲットにする](https://docs.unity3d.com/ja/2023.2/Manual/upm-git.html#revision)、[リポジトリのサブフォルダーにあるパッケージの指定](https://docs.unity3d.com/ja/2023.2/Manual/upm-git.html#subfolder)の書式を踏襲しています
 
 
-
 ## ローカルフォルダ
 ローカルPC上の任意のフォルダをProfileとして参照できます  
 シンボリックリンクとして参照するためアプリケーションをzipなどで固めて配布できない点にご注意ください  
 新しいProfileの開発用途を想定しています
+
+
 ## バックアップ
-Profileを切り替えると、それまでのProfileは`.\HeadquartersData\ProfileBackup\Profile_[yyyyMMdd_HHmmss]`フォルダにバックアップとして残ります  
-バックアップから復旧することも可能です
+Profileを切り替えるとそれまでのProfileは`.\HeadquartersData\ProfileBackup\Profile_[yyyyMMdd_HHmmss]`フォルダにバックアップとして残ります  
+バックアップがあるとUI上に表示され復旧することも可能です
+
+
+# Profileの作成
+
+1. [Profileのフォルダ構成](#Profileのフォルダ構成)でフォルダをローカルPC上に作成します
+1. Profileウィンドウから[ローカルフォルダ](#ローカルフォルダ)でそのフォルダを参照します
+1. 開発中のスクリプトがリアルタイムでHQに反映されるので動作を確認します
+1. GitリポジトリにPushします
+1. ProfileウィンドウからGit URLで指定して自身のProfileに切り替わり正しく動作することを確認します
+1. `.\Headquarters\profiles.json`を編集して自身のProfileを追加すると、Profileウィンドウのリストに表示されるようにります
 
 
 # Profileのフォルダ構成
