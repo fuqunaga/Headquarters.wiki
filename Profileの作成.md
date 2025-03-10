@@ -1,12 +1,9 @@
-
-# Profileの作成
-
 1. [Profileのフォルダ構成](#Profileのフォルダ構成)でフォルダをローカルPC上に作成します
-1. Profileウィンドウから[ローカルフォルダ](#ローカルフォルダ)でそのフォルダを参照します
+1. Profileウィンドウから[[ローカルフォルダ|Profile#ローカルフォルダ]]でそのフォルダを参照します
 1. 開発中のスクリプトがリアルタイムでHQに反映されるので動作を確認します
 1. GitリポジトリにPushします
 1. ProfileウィンドウからGit URLで指定して自身のProfileに切り替わり正しく動作することを確認します
-1. `.\Headquarters\profiles.json`を編集して自身のProfileを追加すると、Profileウィンドウのリストに表示されるようにります
+1. `.\Headquarters\profiles.json`を編集して自身のProfileを追加するとProfileウィンドウのリストに表示されるようにります
 
 
 # Profileのフォルダ構成
